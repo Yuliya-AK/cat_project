@@ -1,0 +1,6 @@
+venv/
+.venv/
+env/
+backup_log.json
+*.env
+__pycache__/
