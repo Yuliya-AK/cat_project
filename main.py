@@ -5,7 +5,6 @@ import os
 import re
 import time
 from dataclasses import dataclass
-from getpass import getpass
 from urllib.parse import quote
 
 import requests
@@ -155,7 +154,7 @@ def run_backup() -> None:
         return
 
     # Токен читаю скрыто или из переменной окружения
-    token = os.getenv("YANDEX_OAUTH_TOKEN") or getpass("Введите OAuth-токен Яндекс.Диска: ")
+    token = os.getenv("YANDEX_OAUTH_TOKEN") or input("Введите OAuth-токен Яндекс.Диска: ").strip()
     if not token:
         print("Ошибка: токен не указан.")
         return
